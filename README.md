@@ -1,266 +1,128 @@
 <!--
   GitHub Profile README for @meghrazchi
-  Put this file in a public repository named exactly: meghrazchi/README.md
+  Aligned with https://meghrazchi.com
 -->
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=800&color=333333&center=true&vCenter=true&width=900&lines=Senior+Backend+Engineer;Distributed+Systems+%E2%80%A2+Cloud+Architecture;LLM+Integration+%E2%80%A2+RAG+%E2%80%A2+Agentic+AI;Munich%2C+Germany+%F0%9F%87%A9%F0%9F%87%AA)](https://git.io/typing-svg)
+# Behzad Meghrazchi
+
+### Senior Backend Engineer & AI Platform Engineer
+
+**Building scalable distributed systems, cloud-native platforms, and production AI / MCP tools.**  
+10+ years of experience · Based in Munich, Germany (EU Remote)
 
 <p>
   <a href="https://meghrazchi.com">
-    <img src="https://img.shields.io/badge/Portfolio-meghrazchi.com-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-meghrazchi.com-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://www.linkedin.com/in/behzad-meghrazchi/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://meghrazchi.com/#contact">
+    <img src="https://img.shields.io/badge/Contact-Get%20in%20Touch-16A34A?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" />
+  </a>
+</p>
+
+`2M+ Users Supported` &nbsp;·&nbsp; `120k+ Peak RPS` &nbsp;·&nbsp; `40% Latency Reduction` &nbsp;·&nbsp; `99.995% Availability`
+
+</div>
+
+---
+
+> **Build for reliability. Engineer for scale. Adopt AI with purpose.**  
+> I design backend systems that stay **boring where reliability matters** and become **experimental where AI creates durable advantage**.
+
+---
+
+## 🚀 Open-Source Apps & Tools
+
+I build open-source developer tools, local-first Rust desktop/CLI apps with native **Model Context Protocol (MCP)** servers, and self-hosted AI platforms.
+
+### Flagship & GitHub Projects
+
+| Project | What It Does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[Rudix](https://github.com/meghrazchi/rudix)** | **Self-hosted & air-gapped RAG platform** for AI document Q&A and enterprise knowledge search. Connects Google Drive, Notion, Confluence & PDFs with citations, confidence scores, RBAC, Langfuse observability, Slack/Teams bots, and a native MCP server. Works with OpenAI or local LLMs (Ollama, vLLM). | `Python` `FastAPI` `Next.js` `Qdrant` `Celery` `MCP` | [Website](https://getrudix.com) · [Case Study](https://meghrazchi.com/projects/rudix/) · [Repo](https://github.com/meghrazchi/rudix) |
+| **[Fossil](https://github.com/meghrazchi/fossil)** | **Fast, lightweight disk space analyzer & visual storage cleaner** for macOS, Windows, and Linux. Rust core with arena memory model, all-core parallel scanning, Tauri + Svelte desktop app, standalone CLI, and native MCP server for AI agents. | `Rust` `Tauri` `Svelte` `CLI` `MCP` | [Case Study](https://meghrazchi.com/projects/fossil/) · [Repo](https://github.com/meghrazchi/fossil) |
+| **[Wandel](https://github.com/meghrazchi/wandel)** | **100% offline, hardware-accelerated media converter** for images, video, audio, and PDFs across macOS, Windows, and Linux. SIMD + Rayon parallelism, GPU acceleration (VideoToolbox, NVIDIA, Intel, AMD), Tauri desktop app, headless CLI, and sandboxed MCP server. | `Rust` `TypeScript` `Tauri` `FFmpeg` `CLI` `MCP` | [Case Study](https://meghrazchi.com/projects/wandel/) · [Repo](https://github.com/meghrazchi/wandel) |
+| **[go-boilerplate](https://github.com/meghrazchi/go-boilerplate)** | **Production-ready Go REST API starter** with DDD architecture, PostgreSQL, Redis, JWT authentication, Swagger docs, Docker, and CI/CD-ready structure. | `Go` `PostgreSQL` `Redis` `Docker` | [Repo](https://github.com/meghrazchi/go-boilerplate) |
+
+### More Open-Source Projects
+
+- **[Word Ladder](https://gitlab.com/benza-group/word-ladder)** — Offline-ready AI vocabulary learning platform with spaced repetition flashcards, `pgvector` semantic search, and AI conversation practice (`NestJS` · `React` · `PostgreSQL` · `pgvector`) — [Case Study](https://meghrazchi.com/projects/word-ladder/)
+- **[BillPilot](https://gitlab.com/benza-group/bill-pilot)** — Multi-tenant financial operations platform for accounts, monthly budgets, recurring invoices, Auth0 RBAC, and AI receipt extraction (`Spring Boot` · `Kotlin` · `Angular` · `PostgreSQL`) — [Case Study](https://meghrazchi.com/projects/bill-pilot/)
+
+---
+
+## 🎯 What I Focus On
+
+- **Distributed Systems & Backend Architecture** — Decomposing legacy monoliths, designing event-driven microservices (Kafka, RabbitMQ, NATS), and hardening APIs with OAuth2/OIDC and Open Policy Agent (OPA).
+- **Production AI, RAG & MCP Engineering** — Citation-grounded RAG pipelines, evals, Langfuse observability, and native Model Context Protocol (MCP) servers that give AI agents safe, local tool access.
+- **High-Performance Systems** — Memory-efficient, multi-core systems in Rust and Go, database query tuning, and data-driven p99 latency optimization.
+- **Cloud-Native Infrastructure & Leadership** — Kubernetes, Terraform, Helm, AWS/GCP, multi-tenant isolation, and setting engineering standards for reliable delivery.
+
+---
+
+## ⚙️ Core Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages & Runtimes** | TypeScript · Python · Go · Rust · Java / Kotlin · Node.js |
+| **AI & LLM Engineering** | RAG Architecture · Model Context Protocol (MCP) · Embeddings & Vector Search · Langfuse · OpenAI / Anthropic · Ollama / vLLM |
+| **Cloud & Infrastructure** | AWS · GCP · Kubernetes · Docker · Terraform · Helm · GitLab CI/CD |
+| **Data & Messaging** | PostgreSQL · Qdrant · pgvector · Redis · MongoDB · Milvus · Apache Kafka · RabbitMQ · NATS · MQTT |
+| **Security & Observability** | Open Policy Agent (OPA) · OAuth2 / OIDC · Keycloak · OpenTelemetry · Prometheus · Grafana · Datadog |
+
+---
+
+## 🧑‍💻 Experience Highlights
+
+| Period | Role & Company | Key Impact |
+| :--- | :--- | :--- |
+| **2025 – Present** | **Senior Backend Developer** · Arculus GmbH | End-to-end LLM/RAG features, **40% latency reduction**, centralized OPA authorization, Kubernetes & Helm scalability. |
+| **2024 – 2025** | **Senior Backend Developer** · E.ON Digital Technology | Led AWS CDK API facade across 3 accounts, multi-tenant Auth0 integration, TDD, and New Relic observability (**-15% MTTR**). |
+| **2022 – 2024** | **Technical Lead / Senior Backend Expert** · ONCARE GmbH | Healthcare backend architecture, query & caching optimization, and migration to typed NestJS/TypeScript services & CI/CD. |
+| **2020 – 2022** | **Senior Backend Developer (Team Lead)** · Rahyab Telecom | Scaled telecom OSS/EMS/NMS platforms for **2M+ users**; re-architected monitoring in Go (**10× faster**); Elasticsearch k-NN semantic search. |
+
+> Full career history (10+ years): [meghrazchi.com/experience](https://meghrazchi.com/experience/)
+
+---
+
+<details>
+<summary><strong>📊 GitHub Activity & Stats</strong></summary>
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-fast.vercel.app/api?username=meghrazchi&show_icons=true&theme=transparent&title_color=60A5FA&text_color=E5E7EB&icon_color=60A5FA&hide_border=false&border_color=334155&rank_icon=github" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-fast.vercel.app/api?username=meghrazchi&show_icons=true&theme=transparent&title_color=0F172A&text_color=334155&icon_color=2563EB&hide_border=false&border_color=CBD5E1&rank_icon=github" />
+    <img height="165" alt="GitHub stats" src="https://github-readme-stats-fast.vercel.app/api?username=meghrazchi&show_icons=true&theme=transparent&title_color=0F172A&text_color=334155&icon_color=2563EB&hide_border=false&border_color=CBD5E1&rank_icon=github" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=meghrazchi&background=00000000&border=334155&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=E5E7EB&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=meghrazchi&background=00000000&border=CBD5E1&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
+    <img height="165" alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=meghrazchi&background=00000000&border=CBD5E1&ring=2563EB&fire=2563EB&currStreakLabel=2563EB&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
+  </picture>
+</div>
+
+</details>
+
+---
+
+## 📡 Let's Build Something
+
+Available for **Senior / Lead architectural consulting**, **high-throughput distributed backends**, and **enterprise LLM / RAG / MCP platforms**.
+
+<div align="center">
+  <a href="https://meghrazchi.com">
+    <img src="https://img.shields.io/badge/Portfolio-meghrazchi.com-0F172A?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/behzad-meghrazchi/">
     <img src="https://img.shields.io/badge/LinkedIn-Behzad%20Meghrazchi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/meghrazchi">
-    <img src="https://img.shields.io/badge/GitHub-@meghrazchi-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://meghrazchi.com/#contact">
+    <img src="https://img.shields.io/badge/Get%20in%20Touch-Contact%20Me-16A34A?style=for-the-badge&logo=maildotru&logoColor=white" alt="Contact" />
   </a>
-</p>
-
-</div>
-
----
-
-## 🧭 `whoami`
-
-```bash
-$ curl -s https://meghrazchi.com/api/profile | jq
-{
-  "name": "Behzad Meghrazchi",
-  "role": "Principal Backend Architect",
-  "base": "Munich, DE",
-  "status": "Open for innovation",
-  "mission": "Building resilient digital backbones",
-  "focus": [
-    "high-performance microservices",
-    "cloud-native infrastructure",
-    "distributed systems",
-    "LLM integration",
-    "RAG pipelines",
-    "agentic AI"
-  ]
-}
-```
-
-I design backend systems that stay **boring where reliability matters** and become **experimental where AI creates durable advantage**.
-
-My work sits at the intersection of:
-
-```mermaid
-mindmap
-  root((Backend Architecture))
-    Distributed Systems
-      Event-driven services
-      API facades
-      Resilient microservices
-    Cloud Platform
-      Kubernetes
-      AWS / GCP
-      Terraform
-      Docker
-    AI Enablement
-      LLM integrations
-      RAG pipelines
-      Agentic workflows
-      MCP-ready systems
-    Engineering Quality
-      Type safety
-      Observability
-      Security
-      Maintainable codebases
-```
-
----
-
-## 🧠 Operating Principles
-
-> Complexity is the enemy of reliability. I design systems that remain transparent, observable, and manageable at scale.
-
-- 🧱 **Architecture before abstraction** — clear boundaries, explicit contracts, fewer surprises.
-- 🔐 **Security as a platform concern** — OAuth2/OIDC, OPA, mTLS, policy enforcement.
-- 📈 **Observability by default** — metrics, traces, logs, feedback loops, and fast MTTR.
-- 🧪 **AI with guardrails** — RAG, citations, confidence signals, and human-verifiable outputs.
-- 🛠️ **Boring tech for critical paths** — innovation is most useful when the system still sleeps at night.
-
----
-
-## ⚙️ Tech Stack
-
-### 🧩 Languages & Runtime
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-</p>
-
-### ☁️ Cloud, Platform & DevOps
-
-<p>
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=flat-square&logo=helm&logoColor=white" />
-</p>
-
-### 🗄️ Data, Search & Messaging
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" />
-  <img src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
-  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" />
-  <img src="https://img.shields.io/badge/NATS-27AAE1?style=flat-square&logo=natsdotio&logoColor=white" />
-  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=eclipsemosquitto&logoColor=white" />
-</p>
-
-### 📊 Observability & Security
-
-<p>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white" />
-  <img src="https://img.shields.io/badge/Langfuse-0f172a?style=flat-square&logo=observability&logoColor=white" />
-  <img src="https://img.shields.io/badge/OAuth2%20%2F%20OIDC-111827?style=flat-square&logo=auth0&logoColor=white" />
-  <img src="https://img.shields.io/badge/mTLS-16A34A?style=flat-square&logo=letsencrypt&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vault-000000?style=flat-square&logo=vault&logoColor=white" />
-</p>
-
----
-
-## 🧬 GitHub Lab
-
-<div align="center">
-
-<div style="display: inline-block; padding: 14px; border: 1.5px solid #cbd5e1; border-radius: 16px; background: #ffffff; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); margin-bottom: 12px;">
-  <a href="https://github.com/meghrazchi/website">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=meghrazchi&repo=website&theme=default&bg_color=ffffff&title_color=3A1078&text_color=333333&icon_color=3A1078&hide_border=true" alt="website repository" />
-  </a>
-</div>
-
-<div style="display: inline-block; padding: 14px; border: 1.5px solid #cbd5e1; border-radius: 16px; background: #ffffff; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); margin-bottom: 12px;">
-  <a href="https://github.com/meghrazchi/go-boilerplate">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=meghrazchi&repo=go-boilerplate&theme=default&bg_color=ffffff&title_color=3A1078&text_color=333333&icon_color=3A1078&hide_border=true" alt="go-boilerplate repository" />
-  </a>
-</div>
-
-<div style="display: inline-block; padding: 14px; border: 1.5px solid #cbd5e1; border-radius: 16px; background: #ffffff; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08); margin-bottom: 12px;">
-  <a href="https://github.com/meghrazchi/rudix">
-    <img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=meghrazchi&repo=rudix&theme=default&bg_color=ffffff&title_color=3A1078&text_color=333333&icon_color=3A1078&hide_border=true" alt="rudix repository" />
-  </a>
-</div>
-
-</div>
-
----
-
-## 📈 Stats Console
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" style="padding: 8px;">
-      <div style="display: inline-block; padding: 14px; border: 1.5px solid #cbd5e1; border-radius: 16px; background: #ffffff; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);">
-        <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=meghrazchi&show_icons=true&theme=default&bg_color=ffffff&title_color=3A1078&text_color=333333&icon_color=3A1078&hide_border=true&rank_icon=github" alt="GitHub stats" />
-      </div>
-    </td>
-    <td align="center" style="padding: 8px;">
-      <div style="display: inline-block; padding: 14px; border: 1.5px solid #cbd5e1; border-radius: 16px; background: #ffffff; box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);">
-        <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=meghrazchi&theme=default&background=ffffff&ring=3A1078&fire=3A1078&currStreakLabel=3A1078&hide_border=true" alt="GitHub streak" />
-      </div>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-## 🧑‍💻 Experience Snapshot
-
-```mermaid
-timeline
-    title Backend / Cloud / AI Engineering Path
-    2022 : Technical Lead / Senior Backend Expert @ ONCARE GmbH
-         : Healthcare backend architecture, query performance, CI/CD, typed services
-    2024 : Senior Backend Developer @ E.ON Digital Technology
-         : AWS CDK API facade, Auth0, observability, TDD, New Relic
-    2025 : Senior Backend Developer @ Arculus GmbH
-         : Performance, security, API integration, Kubernetes scalability, LLM features
-```
-
----
-
-## 🛠️ Current Build Mode
-
-```yaml
-current_status:
-  - refactoring_legacy_monoliths
-  - cloud_native_optimization
-  - event_driven_service_design
-  - secure_api_platforms
-  - llm_features_with_real_observability
-```
-
----
-
-## 🧾 Architecture Notes I Care About
-
-| Theme | My bias |
-|---|---|
-| 🧩 Service design | Make boundaries boring, contracts explicit, and failure modes visible. |
-| 🧱 Legacy modernization | Reduce risk first, then increase speed. |
-| ☁️ Cloud infrastructure | Automate the path, document the edges, observe the runtime. |
-| 🔐 Platform security | Centralized policy beats duplicated authorization logic. |
-| 🤖 LLM features | A useful AI answer should be grounded, inspectable, and measurable. |
-
----
-
-## 📡 Connect
-
-<div align="center">
-
-### Building something backend-heavy, cloud-native, or AI-enabled?
-
-<div style="margin-bottom: 12px; font-weight: 700; color: #EDE9FE;">POST /contact</div>
-<pre style="margin: 0 0 12px; text-align: left; color: #E5E7EB; background: transparent;">
-{
-  "topic": "resilient digital systems",
-  "channels": ["portfolio", "linkedin", "github"],
-  "response": "let's build the backbone"
-}
-</pre>
-
-<br />
-
-<p>
-  <a href="https://meghrazchi.com">
-    <img src="https://img.shields.io/badge/Open%20Portfolio-22C55E?style=for-the-badge&logo=safari&logoColor=white" alt="Open Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/behzad-meghrazchi/">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-</p>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:1e40af,100:0f172a&height=120&section=footer" width="100%" alt="footer" />
-
-`SYSTEM_STATUS: OPEN_FOR_INNOVATION`
-
 </div>
