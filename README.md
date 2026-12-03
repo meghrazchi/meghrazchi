@@ -43,24 +43,24 @@ I build open-source developer tools, local-first Rust desktop/CLI apps with nati
 
 | Project | What It Does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[Rudix](https://github.com/meghrazchi/rudix)** | **Self-hosted & air-gapped RAG platform** for AI document Q&A and enterprise knowledge search. Connects Google Drive, Notion, Confluence & PDFs with citations, confidence scores, RBAC, Langfuse observability, Slack/Teams bots, and a native MCP server. Works with OpenAI or local LLMs (Ollama, vLLM). | `Python` `FastAPI` `Next.js` `Qdrant` `Celery` `MCP` | [Website](https://getrudix.com) · [Case Study](https://meghrazchi.com/projects/rudix/) · [Repo](https://github.com/meghrazchi/rudix) |
-| **[Fossil](https://github.com/meghrazchi/fossil)** | **Fast, lightweight disk space analyzer & visual storage cleaner** for macOS, Windows, and Linux. Rust core with arena memory model, all-core parallel scanning, Tauri + Svelte desktop app, standalone CLI, and native MCP server for AI agents. | `Rust` `Tauri` `Svelte` `CLI` `MCP` | [Case Study](https://meghrazchi.com/projects/fossil/) · [Repo](https://github.com/meghrazchi/fossil) |
-| **[Wandel](https://github.com/meghrazchi/wandel)** | **100% offline, hardware-accelerated media converter** for images, video, audio, and PDFs across macOS, Windows, and Linux. SIMD + Rayon parallelism, GPU acceleration (VideoToolbox, NVIDIA, Intel, AMD), Tauri desktop app, headless CLI, and sandboxed MCP server. | `Rust` `TypeScript` `Tauri` `FFmpeg` `CLI` `MCP` | [Case Study](https://meghrazchi.com/projects/wandel/) · [Repo](https://github.com/meghrazchi/wandel) |
+| **[Rudix](https://github.com/meghrazchi/rudix)** | **Self-hosted & air-gapped RAG platform** for AI document Q&A and enterprise knowledge search. Connects Google Drive, Notion, Confluence & PDFs with citations, confidence scores, RBAC, Langfuse observability, Slack/Teams bots, and a native MCP server. Works with OpenAI or local LLMs (Ollama, vLLM). | `Python` `FastAPI` `Next.js` `Qdrant` `Celery` `MCP` | [Website](https://getrudix.com) · [Repo](https://github.com/meghrazchi/rudix) |
+| **[Fossil](https://github.com/meghrazchi/fossil)** | **Fast, lightweight disk space analyzer & visual storage cleaner** for macOS, Windows, and Linux. Rust core with arena memory model, all-core parallel scanning, Tauri + Svelte desktop app, standalone CLI, and native MCP server for AI agents. | `Rust` `Tauri` `Svelte` `CLI` `MCP` | [Repo](https://github.com/meghrazchi/fossil) |
+| **[Wandel](https://github.com/meghrazchi/wandel)** | **100% offline, hardware-accelerated media converter** for images, video, audio, and PDFs across macOS, Windows, and Linux. SIMD + Rayon parallelism, GPU acceleration (VideoToolbox, NVIDIA, Intel, AMD), Tauri desktop app, headless CLI, and sandboxed MCP server. | `Rust` `TypeScript` `Tauri` `FFmpeg` `CLI` `MCP` | [Repo](https://github.com/meghrazchi/wandel) |
 | **[go-boilerplate](https://github.com/meghrazchi/go-boilerplate)** | **Production-ready Go REST API starter** with DDD architecture, PostgreSQL, Redis, JWT authentication, Swagger docs, Docker, and CI/CD-ready structure. | `Go` `PostgreSQL` `Redis` `Docker` | [Repo](https://github.com/meghrazchi/go-boilerplate) |
 
 ### More Open-Source Projects
 
-- **[Word Ladder](https://gitlab.com/benza-group/word-ladder)** — Offline-ready AI vocabulary learning platform with spaced repetition flashcards, `pgvector` semantic search, and AI conversation practice (`NestJS` · `React` · `PostgreSQL` · `pgvector`) — [Case Study](https://meghrazchi.com/projects/word-ladder/)
-- **[BillPilot](https://gitlab.com/benza-group/bill-pilot)** — Multi-tenant financial operations platform for accounts, monthly budgets, recurring invoices, Auth0 RBAC, and AI receipt extraction (`Spring Boot` · `Kotlin` · `Angular` · `PostgreSQL`) — [Case Study](https://meghrazchi.com/projects/bill-pilot/)
+- **[Word Ladder](https://gitlab.com/benza-group/word-ladder)**: Offline-ready AI vocabulary learning platform with spaced repetition flashcards, `pgvector` semantic search, and AI conversation practice (`NestJS` · `React` · `PostgreSQL` · `pgvector`)
+- **[BillPilot](https://gitlab.com/benza-group/bill-pilot)**: Multi-tenant financial operations platform for accounts, monthly budgets, recurring invoices, Auth0 RBAC, and AI receipt extraction (`Spring Boot` · `Kotlin` · `Angular` · `PostgreSQL`)
 
 ---
 
 ## 🎯 What I Focus On
 
-- **Distributed Systems & Backend Architecture** — Decomposing legacy monoliths, designing event-driven microservices (Kafka, RabbitMQ, NATS), and hardening APIs with OAuth2/OIDC and Open Policy Agent (OPA).
-- **Production AI, RAG & MCP Engineering** — Citation-grounded RAG pipelines, evals, Langfuse observability, and native Model Context Protocol (MCP) servers that give AI agents safe, local tool access.
-- **High-Performance Systems** — Memory-efficient, multi-core systems in Rust and Go, database query tuning, and data-driven p99 latency optimization.
-- **Cloud-Native Infrastructure & Leadership** — Kubernetes, Terraform, Helm, AWS/GCP, multi-tenant isolation, and setting engineering standards for reliable delivery.
+- **Distributed Systems & Backend Architecture**: Decomposing legacy monoliths, designing event-driven microservices (Kafka, RabbitMQ, NATS), and hardening APIs with OAuth2/OIDC and Open Policy Agent (OPA).
+- **Production AI, RAG & MCP Engineering**: Citation-grounded RAG pipelines, evals, Langfuse observability, and native Model Context Protocol (MCP) servers that give AI agents safe, local tool access.
+- **High-Performance Systems**: Memory-efficient, multi-core systems in Rust and Go, database query tuning, and data-driven p99 latency optimization.
+- **Cloud-Native Infrastructure & Leadership**: Kubernetes, Terraform, Helm, AWS/GCP, multi-tenant isolation, and setting engineering standards for reliable delivery.
 
 ---
 
