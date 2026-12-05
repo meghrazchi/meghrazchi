@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Behzad Meghrazchi — Prism Fold M Logo Mark">
+  <title>Behzad Meghrazchi</title>
+  <!-- Left architectural pillar -->
+  <path d="M22 100V38L40 28V90L22 100Z" fill="#7C3AED"/>
+  <!-- Center-left lit facet -->
+  <path d="M40 28L64 54V80L40 54V28Z" fill="#A78BFA"/>
+  <!-- Center-right shaded facet -->
+  <path d="M88 28L64 54V80L88 54V28Z" fill="#5B21B6"/>
+  <!-- Right architectural pillar -->
+  <path d="M106 100V38L88 28V90L106 100Z" fill="#7C3AED"/>
+</svg>

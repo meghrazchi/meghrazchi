@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Behzad Meghrazchi — Light Badge Logo">
+  <title>Behzad Meghrazchi</title>
+  <rect width="128" height="128" rx="28" fill="#F8FAFC"/>
+  <rect x="0.75" y="0.75" width="126.5" height="126.5" rx="27.25" stroke="#E2E8F0" stroke-width="1.5"/>
+  <g transform="translate(12.8 12.8) scale(0.8)">
+    <path d="M22 100V38L40 28V90L22 100Z" fill="#7C3AED"/>
+    <path d="M40 28L64 54V80L40 54V28Z" fill="#A78BFA"/>
+    <path d="M88 28L64 54V80L88 54V28Z" fill="#5B21B6"/>
+    <path d="M106 100V38L88 28V90L106 100Z" fill="#7C3AED"/>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <style>
+    .bg { fill: #0F172A; }
+    .pillar { fill: #8B5CF6; }
+    .lit { fill: #C4B5FD; }
+    .shade { fill: #5B21B6; }
+    @media (prefers-color-scheme: light) {
+      .bg { fill: #F8FAFC; }
+      .pillar { fill: #7C3AED; }
+      .lit { fill: #A78BFA; }
+      .shade { fill: #5B21B6; }
+    }
+  </style>
+  <rect width="32" height="32" rx="7" class="bg"/>
+  <g transform="translate(3.2 3.2) scale(0.2)">
+    <path d="M22 100V38L40 28V90L22 100Z" class="pillar"/>
+    <path d="M40 28L64 54V80L40 54V28Z" class="lit"/>
+    <path d="M88 28L64 54V80L88 54V28Z" class="shade"/>
+    <path d="M106 100V38L88 28V90L106 100Z" class="pillar"/>
+  </g>
+</svg>

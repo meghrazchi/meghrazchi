@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 96" fill="none" role="img" aria-label="meghrazchi — Horizontal Wordmark (Dark Mode)">
+  <title>meghrazchi</title>
+  <g transform="translate(8 14) scale(0.53125)">
+    <path d="M22 100V38L40 28V90L22 100Z" fill="#8B5CF6"/>
+    <path d="M40 28L64 54V80L40 54V28Z" fill="#C4B5FD"/>
+    <path d="M88 28L64 54V80L88 54V28Z" fill="#5B21B6"/>
+    <path d="M106 100V38L88 28V90L106 100Z" fill="#8B5CF6"/>
+  </g>
+  <text x="86" y="61" fill="#F8FAFC" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="600" letter-spacing="-0.03em">meghrazchi<tspan fill="#A78BFA">.</tspan></text>
+</svg>

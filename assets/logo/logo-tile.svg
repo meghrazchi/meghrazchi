@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Behzad Meghrazchi — Purple App Tile Logo">
+  <title>Behzad Meghrazchi</title>
+  <defs>
+    <linearGradient id="prismTileBg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#prismTileBg)"/>
+  <g transform="translate(12.8 12.8) scale(0.8)">
+    <path d="M22 100V38L40 28V90L22 100Z" fill="#FFFFFF"/>
+    <path d="M40 28L64 54V80L40 54V28Z" fill="#FFFFFF" fill-opacity="0.8"/>
+    <path d="M88 28L64 54V80L88 54V28Z" fill="#FFFFFF" fill-opacity="0.48"/>
+    <path d="M106 100V38L88 28V90L106 100Z" fill="#FFFFFF"/>
+  </g>
+</svg>

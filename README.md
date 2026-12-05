@@ -5,6 +5,14 @@
 
 <div align="center">
 
+<a href="https://meghrazchi.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/logo/logo-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/logo/logo-light.svg" />
+    <img src="./assets/logo/logo-light.svg" alt="Behzad Meghrazchi Logo" width="76" height="76" />
+  </picture>
+</a>
+
 # Behzad Meghrazchi
 
 ### Senior Backend Engineer & AI Platform Engineer
