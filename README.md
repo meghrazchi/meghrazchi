@@ -77,11 +77,12 @@ I build open-source developer tools, local-first Rust desktop/CLI apps with nati
 
 | Domain | Technologies |
 | :--- | :--- |
-| **Languages & Runtimes** | TypeScript · Python · Go · Rust · Java / Kotlin · Node.js |
-| **AI & LLM Engineering** | RAG Architecture · Model Context Protocol (MCP) · Embeddings & Vector Search · Langfuse · OpenAI / Anthropic · Ollama / vLLM |
-| **Cloud & Infrastructure** | AWS · GCP · Kubernetes · Docker · Terraform · Helm · GitLab CI/CD |
-| **Data & Messaging** | PostgreSQL · Qdrant · pgvector · Redis · MongoDB · Milvus · Apache Kafka · RabbitMQ · NATS · MQTT |
-| **Security & Observability** | Open Policy Agent (OPA) · OAuth2 / OIDC · Keycloak · OpenTelemetry · Prometheus · Grafana · Datadog |
+| **Languages & Runtimes** | Rust · Go · TypeScript · Python · Java / Kotlin · Node.js |
+| **Backend, APIs & Apps** | gRPC / ConnectRPC · Protobuf (Buf) · FastAPI · NestJS · Tauri · Next.js · Svelte |
+| **AI, Security & Agents** | Model Context Protocol (MCP) · RAG Architecture · AI Red Teaming & Evals · Embeddings & Vector Search · Langfuse · OpenAI / Anthropic · Ollama / vLLM |
+| **Cloud, Sandbox & Infra** | AWS · GCP · Kubernetes · Firecracker · Docker · Terraform / OpenTofu · Helm · Argo CD · GitHub Actions / GitLab CI |
+| **Data & Messaging** | PostgreSQL (RLS / pgvector) · Qdrant · Redis / Valkey · NATS JetStream · Apache Kafka · RabbitMQ · MongoDB · Milvus · MQTT |
+| **Zero-Trust & Observability** | Open Policy Agent (OPA) · OAuth 2.1 / OIDC · Keycloak · Cilium / Istio · OpenTelemetry · Prometheus · Grafana · Datadog |
 
 ---
 
