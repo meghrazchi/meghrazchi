@@ -59,8 +59,8 @@ I build open-source developer tools, local-first Rust desktop/CLI apps with nati
 
 ### More Open-Source Projects
 
-- **[Word Ladder](https://gitlab.com/benza-group/word-ladder)**: Offline-ready AI vocabulary learning platform with spaced repetition flashcards, `pgvector` semantic search, and AI conversation practice (`NestJS` · `React` · `PostgreSQL` · `pgvector`)
-- **[BillPilot](https://gitlab.com/benza-group/bill-pilot)**: Multi-tenant financial operations platform for accounts, monthly budgets, recurring invoices, Auth0 RBAC, and AI receipt extraction (`Spring Boot` · `Kotlin` · `Angular` · `PostgreSQL`)
+- **[Word Ladder](https://github.com/meghrazchi/wordladder)**: Offline-ready AI vocabulary learning platform with spaced repetition flashcards, `pgvector` semantic search, and AI conversation practice (`NestJS` · `React` · `PostgreSQL` · `pgvector`)
+- **[BillPilot](https://github.com/meghrazchi/billpilot)**: Multi-tenant financial operations platform for accounts, monthly budgets, recurring invoices, Auth0 RBAC, and AI receipt extraction (`Spring Boot` · `Kotlin` · `Angular` · `PostgreSQL`)
 
 ---
 
